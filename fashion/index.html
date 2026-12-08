@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fashion Longbox</title>
+<meta name="description" content="Track down high fashion magazines and their seasonal issues: spring, Easter, summer, fall and Christmas.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="brand-name">Fashion Longbox</span>
+    <span class="brand-sub">Magazines and their seasonal issues</span>
+  </div>
+  <nav class="tabs" aria-label="Views">
+    <button type="button" class="tab" data-view="timeline">Timeline</button>
+    <button type="button" class="tab" data-view="hunt">Hunt</button>
+    <button type="button" class="tab" data-view="covers">Covers</button>
+    <button type="button" class="tab" data-view="mags">Magazines</button>
+  </nav>
+</header>
+
+<div class="bar">
+  <input type="search" id="q" placeholder="Search cover, photographer, editor, notes" aria-label="Search">
+  <div class="chips" id="seasons" role="group" aria-label="Seasons"></div>
+  <select id="mag" aria-label="Magazine"></select>
+  <select id="status" aria-label="Status">
+    <option value="">Any status</option>
+    <option value="want">Want</option>
+    <option value="hunting">Hunting</option>
+    <option value="have">Have</option>
+  </select>
+</div>
+
+<main id="main"></main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-in" id="drawer-in"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<footer class="foot">
+  <span id="counts"></span>
+  <span class="foot-actions">
+    <button type="button" id="export">Export my list</button>
+    <label class="import">Import<input type="file" id="import" accept="application/json"></label>
+  </span>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
