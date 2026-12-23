@@ -50,6 +50,6 @@ window.TIMELINE.roles = {
     "Rorschach", "Doctor Manhattan", "Nite Owl", "Silk Spectre", "Flash (Wally West)", "Blue Beetle", "Suicide Squad", "Amanda Waller",
     "Deadshot", "Dream", "Tim Drake", "Steel", "Eradicator", "Green Lantern (Kyle Rayner)", "Starman (Jack Knight)", "Red Hood",
     "Blue Beetle (Jaime Reyes)", "Damian Wayne", "Robin (Damian Wayne)", "Batwoman (Kate Kane)", "Green Lantern (Hal Jordan)",
-    "Batman (Dick Grayson)", "Deadman", "Batman (Thomas Wayne)", "Mister Miracle", "Big Barda", "Monitors", "Artemis"
+    "Batman (Dick Grayson)", "Deadman", "Batman (Thomas Wayne)", "Mister Miracle", "Big Barda", "Monitors", "Artemis", "Black Canary", "Hawkgirl", "Hawkman", "Zatanna", "Ant-Man (Scott Lang)"
   ]
 };

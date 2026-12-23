@@ -63,8 +63,21 @@ for (const k of ['catalog', 'catalogDone', 'core', 'arcs', 'lists', 'heroes', 'e
 // Characters whose every appearance is pulled in, and the creators whose
 // credits are tracked. Names must match Metron's.
 // Metron ids for heroes whose plain name matches someone else first.
-const HERO_IDS = { Thor: 138 }; // "Thor (Marvel)"
-const HEROES = ['Batman', 'Spider-Man', 'Captain America', 'Iron Man', 'Superman', 'Wonder Woman', 'Wolverine', 'Hulk', 'Thor'];
+// The rest are pinned too, so a same-name character can never slip in.
+const HERO_IDS = {
+  Thor: 138, // "Thor (Marvel)"
+  // Justice League
+  'Flash (Barry Allen)': 19, 'Flash (Wally West)': 17, 'Green Lantern (Hal Jordan)': 98, 'Green Lantern (John Stewart)': 90,
+  Aquaman: 86, 'Martian Manhunter': 91, Cyborg: 87, 'Green Arrow': 542, 'Black Canary': 226, Hawkgirl: 88, Hawkman: 115, Zatanna: 70,
+  // Avengers
+  'Black Widow': 118, Hawkeye: 127, 'Ant-Man': 378, 'Ant-Man (Scott Lang)': 155, Wasp: 379, 'Black Panther': 117,
+  'Scarlet Witch': 153, Vision: 606, 'Carol Danvers': 121, 'Doctor Strange': 122,
+  // Villains
+  Joker: 83, 'Lex Luthor': 191, Darkseid: 200, Sinestro: 1668,
+  'Doctor Doom': 276, Thanos: 96, Loki: 131, Ultron: 1407, Kang: 160, 'Red Skull': 2197, Magneto: 1012
+};
+const HEROES = ['Batman', 'Spider-Man', 'Captain America', 'Iron Man', 'Superman', 'Wonder Woman', 'Wolverine', 'Hulk', 'Thor',
+  ...Object.keys(HERO_IDS).filter((n) => n !== 'Thor')];
 const CREATORS = [
   // Batman
   'Bob Kane', 'Bill Finger', 'Jerry Robinson', 'Dick Sprang', 'Sheldon Moldoff', 'Carmine Infantino', 'Gardner Fox',
